@@ -53,3 +53,32 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# CCS/Eclipse 工作空间缓存
+/.jxbrowser.userdata/
+/.metadata/
+/RemoteSystemsTempFiles/
+/.recommenders/
+/dvt/
+
+# 每个 CCS 项目的构建输出目录
+Debug/
+Release/
+
+# 常见编译产物
+*.out
+*.map
+*.bin
+*.hex
+*.obj
+*.d
+*.lst
+*.log
+
+# 若使用 SysConfig，忽略构建目录中的 syscfg 生成缓存
+Debug/syscfg/
+Release/syscfg/
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
